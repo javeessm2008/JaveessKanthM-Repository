@@ -1,0 +1,29 @@
+<!DOTYPE html
+<html>
+<head>
+    <title>Email Validation</title>
+
+    <script>
+        function validate() {
+            let email=document.getElementById('email').value;
+            if (!email.include('@')){
+                alert('Invalid Email');
+                return false;
+            }
+         }
+    </script>
+</head>
+
+<body>
+
+    <h2>Email Validation Form</h2></h2>
+
+    <form onsubmit="return validate()">
+
+        <label>Email:</label>
+        <input type="text" id="email">
+        
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>    
